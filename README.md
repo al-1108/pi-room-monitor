@@ -1,6 +1,6 @@
 # Pi Room Monitor
 
-Full-stack temperature monitoring dashboard built with Next.js, React, FastAPI, and SQLite, designed for deployment on a Raspberry Pi 5.
+Full-stack temperature monitoring dashboard built with Next.js, React, FastAPI, and SQLite, designed for local deployment on a Raspberry Pi 5.
 
 Uses a DHT11 temperature and humidity sensor connected to the Raspberry Pi 5.
 

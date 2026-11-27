@@ -27,8 +27,8 @@ def run_sensor():
     while True:
         now = datetime.now()
 
-        # next_min = (now.minute // 5 + 1) * 5
-        next_min = (now.minute + 1)
+        next_min = (now.minute // 5 + 1) * 5
+        # next_min = (now.minute + 1)
 
         next_reading = now.replace(
             minute=0,
